@@ -17,12 +17,12 @@ End Time: [6:45 pm]
 
 
 
-1. Coding standard            RA/SA      03/10/2019
+1. Coding standard         -----   RA/SA      03/10/2019
 
-2. Opening git                 SA         30/10/2019
-3. Upload meeting minutes      SA         30/10/2019
+2. Opening git              -----   SA         30/10/2019
+3. Upload meeting minutes   -----   SA         30/10/2019
 
-4. Documentation tools         SA         31/10/2019
+4. Documentation tools      -----   SA         31/10/2019
 
   
  
